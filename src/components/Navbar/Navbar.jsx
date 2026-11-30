@@ -56,7 +56,8 @@ export default function Navbar() {
   }, [menuOpen]);
 
   // The onboarding flow is a standalone, distraction-free page (no nav).
-  if (path === '/onboarding') return null;
+  // The private thesis pages are also standalone (no nav, no link anywhere).
+  if (path === '/onboarding' || path === '/thesis' || path?.startsWith('/thesis/')) return null;
 
   return (
     <header className={styles.nav} suppressHydrationWarning>
