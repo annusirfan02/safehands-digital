@@ -48,7 +48,7 @@ export default function ThesisPage() {
         </section>
 
         <section id="reader">
-          <h2 className={styles.h2}>Full thesis (72 pages)</h2>
+          <h2 className={styles.h2}>Full thesis (83 pages)</h2>
           <iframe className={styles.viewer} src="/api/thesis/file" title="Thesis PDF" />
         </section>
       </article>
